@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  margin-top: 50px;
+  padding: 0 10px;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+.converter-box {
+  background-color: #fff;
+  max-width: 450px;
+  padding: 25px;
+  height: 390px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  width: 100%;
+}
+.converter-box :where(label){
+  font-size: 16px;
+  margin: 10px;
+  font-weight: 550;
+}
+.converter-box h2{
+  margin: 10px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px 15px;
+  font-size: 17px;
+  font-weight: 650;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid gray;
+  outline: 0;
+}
+
+.currency-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 15px 0;
+}
+
+#swapBtn {
+  padding: 10px;
+  border: 0;
+  outline: 0;
+  border-radius: 20%;
+  background-color: #00c6ff;
+  font-size: 18px;
+  margin-top: 25px;
+  transition: all 0.5s ease;
+}
+
+#swapBtn:hover {
+  background-color: #0c6179;
+  cursor: pointer;
+}
+
+#convertBtn {
+  width: 100%;
+  padding: 12px 10px;
+  border: 0;
+  outline: 0;
+  margin-top: 20px;
+  cursor: pointer;
+  background-color: #00c6ff;
+  color: #000;
+  font-size: 17px;
+  font-weight: 550;
+  border-radius: 5px;
+}
+
+#result{
+  margin-top: 10px;
+  margin-bottom: 20px;
+  font-size: 17px;
+  font-weight: 550;
+}
+
+#swapBtn:active{
+  transform: rotate(360deg);
+}
